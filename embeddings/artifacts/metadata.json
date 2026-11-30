@@ -1,0 +1,15 @@
+{
+  "model": "openai/text-embedding-3-small",
+  "reviews": 20,
+  "products": 20,
+  "dimensions": 1536,
+  "stats": {
+    "requests": 8,
+    "prompt_tokens": 1285,
+    "latency_s": 17.265563400113024,
+    "cache_hits": 3,
+    "errors": 0
+  },
+  "real_api": true,
+  "bounded_limit": 20
+}

@@ -1,0 +1,23 @@
+{
+  "model": "google/gemini-2.5-flash-lite",
+  "scope": "live judge calibration on five authored scenarios; not production answer quality",
+  "cases_attempted": 5,
+  "valid_judge_results": 5,
+  "failed_cases": 0,
+  "api_attempts": 5,
+  "api_responses_received": 5,
+  "expected_checks_passed": 11,
+  "expected_checks_total": 12,
+  "expected_case_matches": 4,
+  "usage_reported_responses": 5,
+  "reported_tokens": {
+    "prompt_tokens": 1202,
+    "completion_tokens": 330,
+    "total_tokens": 1532
+  },
+  "mean_attempt_latency_s": 1.6092168199829757,
+  "monetary_cost": null,
+  "limitations": "Small synthetic calibration; citation validity checked deterministically, not a measure of judge agreement; actual generation and human validation pending.",
+  "judge_score_checks_passed": 7,
+  "judge_score_checks_total": 8
+}

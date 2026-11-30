@@ -1,0 +1,47 @@
+{
+  "scope": "bounded local retrieval -> generation -> judge; not router integration",
+  "generator": "google/gemini-2.5-flash",
+  "judge": "google/gemini-2.5-flash-lite",
+  "judge_shared_family_bias": true,
+  "selected": 3,
+  "completed": 3,
+  "retrieval_successes": 3,
+  "retrieval_failures": 0,
+  "generation_failures": 0,
+  "judged": 3,
+  "grounding_mean": 1.0,
+  "relevance_mean": 1.0,
+  "reference_match_mean": 1.0,
+  "claim_grounding": {
+    "claims": 4,
+    "supported": 4,
+    "unsupported": 0,
+    "contradicted": 0,
+    "direct_evidence_claims": 4,
+    "model_inference_claims": 0
+  },
+  "canonical_citation_cases": 2,
+  "citation_cases": 3,
+  "abstentions": 0,
+  "abstention_quality": {
+    "heuristic_correct": 1,
+    "heuristic_scored": 3,
+    "method": "answer-string phrase heuristic vs gold answerability scope; judge relevance/reference_match are reported separately"
+  },
+  "retrieval_latency_mean_s": 0.015225266688503325,
+  "generation_latency_mean_s": 2.0300143000204116,
+  "total_latency_mean_s": 4.266952000015105,
+  "embedding_stats": {
+    "requests": 0,
+    "prompt_tokens": 0,
+    "latency_s": 0.0,
+    "cache_hits": 114,
+    "errors": 0
+  },
+  "monetary_cost": null,
+  "limitations": [
+    "Gold reference IDs are source-review recovery labels, not comprehensive semantic relevance.",
+    "Judge shares Gemini family with generator.",
+    "Claim-level labels are model-judged; human review pending."
+  ]
+}

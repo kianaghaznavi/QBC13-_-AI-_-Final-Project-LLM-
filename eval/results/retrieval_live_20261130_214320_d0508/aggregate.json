@@ -1,0 +1,32 @@
+[
+  {
+    "method": "bm25",
+    "queries": 29,
+    "Recall@5": 0.896551724137931,
+    "MRR@5": 0.38850574712643676,
+    "HitRate@5": 0.896551724137931,
+    "mean_local_latency_s": 4.878275674478761e-05,
+    "p50_local_latency_s": 4.3199979700148106e-05,
+    "p95_local_latency_s": 0.00010066002141684294
+  },
+  {
+    "method": "dense",
+    "queries": 29,
+    "Recall@5": 0.9310344827586207,
+    "MRR@5": 0.44367816091954027,
+    "HitRate@5": 0.9310344827586207,
+    "mean_local_latency_s": 5.723103672137548e-05,
+    "p50_local_latency_s": 1.9700033590197563e-05,
+    "p95_local_latency_s": 3.505996428430079e-05
+  },
+  {
+    "method": "hybrid",
+    "queries": 29,
+    "Recall@5": 1.0,
+    "MRR@5": 0.4580459770114942,
+    "HitRate@5": 1.0,
+    "mean_local_latency_s": 0.00011316896416246891,
+    "p50_local_latency_s": 6.660004146397114e-05,
+    "p95_local_latency_s": 0.00013506002724170677
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "method": "bm25",
+    "queries": 30,
+    "Recall@5": 0.9,
+    "MRR@5": 0.3849999999999999,
+    "HitRate@5": 0.9,
+    "mean_local_latency_s": 8.412999644254644e-05,
+    "p50_local_latency_s": 6.430002395063639e-05,
+    "p95_local_latency_s": 0.0002376699878368526
+  },
+  {
+    "method": "dense",
+    "queries": 30,
+    "Recall@5": 0.9333333333333333,
+    "MRR@5": 0.4272222222222223,
+    "HitRate@5": 0.9333333333333333,
+    "mean_local_latency_s": 2.538999542593956e-05,
+    "p50_local_latency_s": 1.6000005416572094e-05,
+    "p95_local_latency_s": 4.006995586678382e-05
+  },
+  {
+    "method": "hybrid",
+    "queries": 30,
+    "Recall@5": 1.0,
+    "MRR@5": 0.43277777777777776,
+    "HitRate@5": 1.0,
+    "mean_local_latency_s": 0.00011619332168872158,
+    "p50_local_latency_s": 8.499994874000549e-05,
+    "p95_local_latency_s": 0.00034455991117283676
+  }
+]

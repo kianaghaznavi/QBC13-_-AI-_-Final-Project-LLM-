@@ -1,0 +1,29 @@
+{
+  "texts": 2,
+  "cold_intended_elapsed_s": 2.242437000037171,
+  "warm_intended_elapsed_s": 0.018597399932332337,
+  "vectors_match": true,
+  "stats_before": {
+    "requests": 8,
+    "prompt_tokens": 2611,
+    "latency_s": 15.613765000016429,
+    "cache_hits": 9,
+    "errors": 0
+  },
+  "stats_after_first": {
+    "requests": 9,
+    "prompt_tokens": 2651,
+    "latency_s": 17.835727300029248,
+    "cache_hits": 9,
+    "errors": 0
+  },
+  "stats_after_second": {
+    "requests": 9,
+    "prompt_tokens": 2651,
+    "latency_s": 17.835727300029248,
+    "cache_hits": 11,
+    "errors": 0
+  },
+  "monetary_cost": null,
+  "note": "Confirm cold/warm behavior from actual counter changes; pricing not verified. Synthetic probes test infrastructure, not retrieval quality."
+}

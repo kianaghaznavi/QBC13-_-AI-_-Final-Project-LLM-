@@ -1,0 +1,156 @@
+{
+  "scope": "Saved live evaluations; aggregation makes no API calls.",
+  "retrieval": {
+    "metrics": [
+      {
+        "method": "bm25",
+        "queries": 29,
+        "Recall@5": 0.896551724137931,
+        "MRR@5": 0.38850574712643676,
+        "HitRate@5": 0.896551724137931,
+        "NDCG@5": 0.5145857086995552
+      },
+      {
+        "method": "dense",
+        "queries": 29,
+        "Recall@5": 0.9310344827586207,
+        "MRR@5": 0.4436781609195402,
+        "HitRate@5": 0.9310344827586207,
+        "NDCG@5": 0.5648173551859774
+      },
+      {
+        "method": "hybrid",
+        "queries": 29,
+        "Recall@5": 1.0,
+        "MRR@5": 0.45804597701149424,
+        "HitRate@5": 1,
+        "NDCG@5": 0.5903941817706809
+      }
+    ],
+    "queries": 29,
+    "corpus_documents": 89,
+    "queries_with_at_most_5_eligible_reviews": 20,
+    "mean_eligible_reviews": 4.6207,
+    "relevance_labels": "one known source review per query; not exhaustive topical relevance",
+    "latency_note": "reported ranking latency is local ranking only and excludes API embedding time"
+  },
+  "embedding_cache": {
+    "model": "openai/text-embedding-3-small",
+    "dimensions": 1536,
+    "built_review_embeddings": 20,
+    "built_product_embeddings": 20,
+    "live_corpus_bodies": 89,
+    "live_queries": 29,
+    "cold_s": 2.242437000037171,
+    "warm_s": 0.018597399932332337,
+    "speedup": 120.57798445999985,
+    "vectors_identical": true,
+    "requests": 9,
+    "prompt_tokens": 2651,
+    "cache_hits": 11,
+    "errors": 0,
+    "monetary_cost": null
+  },
+  "judge": {
+    "model": "google/gemini-2.5-flash-lite",
+    "scope": "live judge calibration on five authored scenarios; not production answer quality",
+    "cases_attempted": 5,
+    "valid_judge_results": 5,
+    "failed_cases": 0,
+    "api_attempts": 5,
+    "api_responses_received": 5,
+    "expected_checks_passed": 11,
+    "expected_checks_total": 12,
+    "expected_case_matches": 4,
+    "usage_reported_responses": 5,
+    "reported_tokens": {
+      "prompt_tokens": 1202,
+      "completion_tokens": 330,
+      "total_tokens": 1532
+    },
+    "mean_attempt_latency_s": 1.6092168199829757,
+    "monetary_cost": null,
+    "limitations": "Small synthetic calibration; citation validity checked deterministically, not a measure of judge agreement; actual generation and human validation pending.",
+    "judge_score_checks_passed": 7,
+    "judge_score_checks_total": 8
+  },
+  "gold_qa": {
+    "scope": "oracle-evidence QA pilot; no retrieval/router/compare evaluation; reference criteria not human-validated",
+    "generator_model": "google/gemini-2.5-flash",
+    "judge_model": "google/gemini-2.5-flash-lite",
+    "same_model": false,
+    "selected": 10,
+    "attempted": 10,
+    "generated": 10,
+    "judged": 10,
+    "failed_or_unjudged": 0,
+    "scores": {
+      "all": {
+        "n": 10,
+        "grounding_score": {
+          "mean": 1,
+          "scored_n": 10
+        },
+        "relevance_score": {
+          "mean": 1,
+          "scored_n": 10
+        },
+        "reference_match_score": {
+          "mean": 1,
+          "scored_n": 10
+        }
+      },
+      "answerable": {
+        "n": 5,
+        "grounding_score": {
+          "mean": 1,
+          "scored_n": 5
+        },
+        "relevance_score": {
+          "mean": 1,
+          "scored_n": 5
+        },
+        "reference_match_score": {
+          "mean": 1,
+          "scored_n": 5
+        }
+      },
+      "unanswerable": {
+        "n": 5,
+        "grounding_score": {
+          "mean": 1,
+          "scored_n": 5
+        },
+        "relevance_score": {
+          "mean": 1,
+          "scored_n": 5
+        },
+        "reference_match_score": {
+          "mean": 1,
+          "scored_n": 5
+        }
+      }
+    },
+    "generated_with_invalid_citation": 0,
+    "generated_with_no_citations": 6,
+    "api_attempts": 21,
+    "api_responses": 20,
+    "usage_reported_responses": 20,
+    "reported_tokens": {
+      "prompt_tokens": 4500,
+      "completion_tokens": 2703,
+      "total_tokens": 7203
+    },
+    "mean_attempt_latency_s": 1.9092393333225377,
+    "monetary_cost": null
+  },
+  "qa_citation_audit": {
+    "cases": 10,
+    "canonical_coverage": 4,
+    "malformed_marker_cases": 1,
+    "missing_marker_cases": 5,
+    "unsupported_id_cases": 0,
+    "duplicate_id_cases": 2
+  },
+  "costs": "Unknown; no verified billing metadata."
+}

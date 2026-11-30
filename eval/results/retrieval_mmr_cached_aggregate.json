@@ -1,0 +1,27 @@
+{
+  "scope": "Retrieval V2, same 30 queries and 86 eligible review bodies; one known source review per query; binary source-recovery proxy",
+  "embedding_model": "openai/text-embedding-3-small",
+  "dimensions": 1536,
+  "queries": 30,
+  "corpus_documents": 86,
+  "queries_with_at_most_5_candidates": 21,
+  "candidate_pool": "all product-filtered eligible documents; MMR selected up to 5",
+  "mmr": {
+    "lambda": 0.7,
+    "Recall@5": 0.9666666666666667,
+    "MRR@5": 0.445,
+    "NDCG@5": 0.5743483162356932
+  },
+  "hybrid_baseline": {
+    "method": "RRF k0=60",
+    "Recall@5": 1.0,
+    "MRR@5": 0.4327777778,
+    "NDCG@5": 0.5705164939
+  },
+  "api_requests": 0,
+  "vectors_from_cache": true,
+  "limitations": [
+    "one source-review label per query; other relevant reviews may be unlabeled",
+    "not comprehensive topical relevance or production ranking quality"
+  ]
+}

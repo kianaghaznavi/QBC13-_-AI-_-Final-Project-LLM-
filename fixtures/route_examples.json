@@ -1,0 +1,38 @@
+[
+  {
+    "intent": "search",
+    "text": "گوشی برای عکاسی",
+    "data_filters": {},
+    "semantic_query": "گوشی برای عکاسی"
+  },
+  {
+    "intent": "qa",
+    "text": "باتری این گوشی چطور است؟",
+    "data_filters": {},
+    "semantic_query": "باتری این گوشی چطور است؟"
+  },
+  {
+    "intent": "compare",
+    "text": "مقایسه دو گوشی",
+    "data_filters": {},
+    "semantic_query": "مقایسه دو گوشی"
+  },
+  {
+    "intent": "analytics",
+    "text": "آمار نظرها",
+    "data_filters": {},
+    "semantic_query": "آمار نظرها"
+  },
+  {
+    "intent": "out_of_scope",
+    "text": "وضعیت آب و هوا",
+    "data_filters": {},
+    "semantic_query": "وضعیت آب و هوا"
+  },
+  {
+    "intent": "clarify",
+    "text": "کدام محصول؟",
+    "data_filters": {},
+    "semantic_query": "کدام محصول؟"
+  }
+]

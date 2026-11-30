@@ -1,0 +1,21 @@
+{
+  "configured_embedding_model": "openai/text-embedding-3-small",
+  "corpus_documents": 89,
+  "queries": 29,
+  "status": "retrieval_complete",
+  "api_embedding_elapsed_s": {
+    "corpus": 11.880668699974194,
+    "queries": 4.1497141000581905
+  },
+  "note": "Same product-filtered corpus for all methods. One known source review per title query; source recovery proxy, not exhaustive topical recall. Small candidate pools and zero token overlap can make lexical ties common. Latency of ranking excludes embedding API; API batch elapsed time is reported separately.",
+  "embedder_stats": {
+    "requests": 8,
+    "prompt_tokens": 2611,
+    "latency_s": 15.613765000016429,
+    "cache_hits": 9,
+    "errors": 0
+  },
+  "embedder_model_attribute": "openai/text-embedding-3-small",
+  "dimensions": 1536,
+  "hybrid_method": "RRF k0=60 over all product-filtered candidates"
+}

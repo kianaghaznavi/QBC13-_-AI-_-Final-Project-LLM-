@@ -1,0 +1,37 @@
+{
+  "metrics": [
+    {
+      "method": "bm25",
+      "queries": 29,
+      "Recall@5": 0.896551724137931,
+      "MRR@5": 0.38850574712643676,
+      "HitRate@5": 0.896551724137931,
+      "NDCG@5": 0.5145857086995552
+    },
+    {
+      "method": "dense",
+      "queries": 29,
+      "Recall@5": 0.9310344827586207,
+      "MRR@5": 0.4436781609195402,
+      "HitRate@5": 0.9310344827586207,
+      "NDCG@5": 0.5648173551859774
+    },
+    {
+      "method": "hybrid",
+      "queries": 29,
+      "Recall@5": 1.0,
+      "MRR@5": 0.45804597701149424,
+      "HitRate@5": 1,
+      "NDCG@5": 0.5903941817706809
+    }
+  ],
+  "diagnostics": {
+    "queries": 29,
+    "corpus_documents": 89,
+    "queries_with_at_most_5_eligible_reviews": 20,
+    "mean_eligible_reviews": 4.620689655172414,
+    "label_scope": "one known source review per title query; binary relevance; other relevant reviews may be unlabeled",
+    "hybrid_method": "RRF k0=60 over all product-filtered candidates",
+    "api_calls": 0
+  }
+}

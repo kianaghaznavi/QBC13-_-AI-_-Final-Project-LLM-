@@ -1,0 +1,33 @@
+{
+  "scope": "10 offline Persian discovery cases; lexical-only because no embedder/API used",
+  "query_types": [
+    "exact_name",
+    "Persian_spelling_variant",
+    "paraphrase_prefix",
+    "ambiguous_generic",
+    "category_filter",
+    "brand_filter",
+    "price_range",
+    "combined_filters",
+    "unknown_product",
+    "irrelevant_request"
+  ],
+  "cases": 10,
+  "resolution_cases": 6,
+  "resolution_correct": 6,
+  "resolution_accuracy": 1.0,
+  "ranking_labeled_cases": 3,
+  "Recall@5": 1.0,
+  "MRR": 1.0,
+  "filter_violations": 0,
+  "exceptions": 0,
+  "mean_local_latency_s": 0.10944807998603209,
+  "p95_local_latency_s": 0.17548626496572978,
+  "human_reviewed": false,
+  "api_calls": 0,
+  "limitations": [
+    "Paraphrase case preserves the full product title and is not a broad semantic test.",
+    "Expected IDs are machine-derived from source product names; no human relevance adjudication.",
+    "No dense product vectors available in this run; semantic quality remains unmeasured."
+  ]
+}
