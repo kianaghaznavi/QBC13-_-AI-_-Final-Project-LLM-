@@ -1,0 +1,28 @@
+{
+  "scope": "all source products; comments restricted to valid product relationships",
+  "products": 3000,
+  "matched_comments": 4567,
+  "joined_review_count_sum": 4567,
+  "products_with_zero_reviews": 0,
+  "products_with_zero_decisive_labels": 537,
+  "recommended_count": 3147,
+  "not_recommended_count": 372,
+  "recommendation_denominator": 3519,
+  "recommendation_ratio": 0.8942881500426257,
+  "wilson_95_lower": 0.8836959211825491,
+  "wilson_95_upper": 0.9040204811698175,
+  "missing_label_comments": 631,
+  "no_idea_comments": 417,
+  "excluded_from_recommendation_denominator": 1048,
+  "bayesian_rating_prior_mean": 4.021009350275713,
+  "bayesian_average_nonnull_products": 3000,
+  "join": {
+    "comment_rows": 50000,
+    "matched_rows": 4567,
+    "row_coverage": 0.09134,
+    "unique_products_in_comments": 35060,
+    "matched_unique_products": 3000,
+    "unique_product_coverage": 0.08556759840273816
+  },
+  "monetary_cost": null
+}

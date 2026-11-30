@@ -1,0 +1,80 @@
+{
+  "scope": "v2 product-scoped source-review recovery; binary one-source labels; no API calls",
+  "fixture": "fixtures/v2",
+  "corpus_documents": 86,
+  "queries": 30,
+  "mean_candidate_pool": 4.733333333333333,
+  "max_candidate_pool": 6,
+  "dense_status": "complete_cache_only",
+  "embedding_model": "openai/text-embedding-3-small",
+  "embedding_dimensions": 1536,
+  "embedding_cache_stats": {
+    "requests": 0,
+    "prompt_tokens": 0,
+    "latency_s": 0.0,
+    "cache_hits": 116,
+    "errors": 0
+  },
+  "results": [
+    {
+      "method": "bm25",
+      "queries": 30,
+      "Recall@5": 0.9,
+      "Recall@10": 1.0,
+      "MRR": 0.4016666666666666,
+      "NDCG@5": 0.5115908552293554,
+      "NDCG@10": 0.5472115739401576,
+      "HitRate@5": 0.9,
+      "HitRate@10": 1.0,
+      "candidate_pool": 4.733333333333333,
+      "latency_s": 6.44200132228434e-05
+    },
+    {
+      "method": "dense",
+      "queries": 30,
+      "Recall@5": 0.9333333333333333,
+      "Recall@10": 1.0,
+      "MRR": 0.4383333333333334,
+      "NDCG@5": 0.5524673347470528,
+      "NDCG@10": 0.5762144805542543,
+      "HitRate@5": 0.9333333333333333,
+      "HitRate@10": 1.0,
+      "candidate_pool": 4.733333333333333,
+      "latency_s": 4.7110001711795725e-05
+    },
+    {
+      "method": "hybrid_rrf",
+      "queries": 30,
+      "Recall@5": 1.0,
+      "Recall@10": 1.0,
+      "MRR": 0.43277777777777776,
+      "NDCG@5": 0.5705164939289972,
+      "NDCG@10": 0.5705164939289972,
+      "HitRate@5": 1.0,
+      "HitRate@10": 1.0,
+      "candidate_pool": 4.733333333333333,
+      "latency_s": 4.7110001711795725e-05
+    },
+    {
+      "method": "hybrid_rrf_mmr",
+      "queries": 30,
+      "Recall@5": 0.9666666666666667,
+      "Recall@10": 1.0,
+      "MRR": 0.4505555555555556,
+      "NDCG@5": 0.574348316235693,
+      "NDCG@10": 0.5862218891392939,
+      "HitRate@5": 0.9666666666666667,
+      "HitRate@10": 1.0,
+      "candidate_pool": 4.733333333333333,
+      "latency_s": 0.00021697667737801868
+    }
+  ],
+  "reranking": "unavailable: no real scorer/model supplied",
+  "mmr": "MMR over hybrid RRF candidate order with cached real dense vectors",
+  "monetary_cost": null,
+  "limitations": [
+    "Source-review recovery only; other relevant reviews are unlabeled.",
+    "Pool size is determined by sparse matched source comments per product.",
+    "Local rank latency excludes embedding generation and cache lookup time."
+  ]
+}

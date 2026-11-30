@@ -1,0 +1,63 @@
+# Secrets
+.env
+
+# Data (ignored)
+data/raw/
+data/processed/
+data/indices/
+data/evaluation_input/*.parquet
+data/evaluation_input/processed/
+embeddings/*
+!embeddings/artifacts/
+embeddings/artifacts/*
+!embeddings/artifacts/metadata.json
+embeddings/cache/
+embeddings/*.npy
+embeddings/*.csv
+eval/results/*.jsonl
+eval/results/*_raw.json
+eval/results/*
+!eval/results/consolidated_evaluation.json
+!eval/results/retrieval_live_20261130_214320_d0508/
+eval/results/retrieval_live_20261130_214320_d0508/*
+!eval/results/retrieval_live_20261130_214320_d0508/aggregate.json
+!eval/results/retrieval_live_20261130_214320_d0508/cache_benchmark.json
+!eval/results/retrieval_live_20261130_214320_d0508/metrics_with_ndcg.csv
+!eval/results/retrieval_live_20261130_214320_d0508/metrics_with_ndcg.json
+!eval/results/retrieval_live_20261130_214320_d0508/status.json
+!eval/results/judge_live_20261130_214908_cea62/
+eval/results/judge_live_20261130_214908_cea62/*
+!eval/results/judge_live_20261130_214908_cea62/summary.json
+!eval/results/gold_qa_live_20261130_182739_f0818f/
+eval/results/gold_qa_live_20261130_182739_f0818f/*
+!eval/results/gold_qa_live_20261130_182739_f0818f/aggregate.json
+fixtures/*.parquet
+fixtures/**/*.parquet
+.env*
+*.key
+*.pem
+
+# Review text / human annotation inputs and generated private evaluation rows
+eval/qa_gold.csv
+eval/human_review_sheet.csv
+eval/results/*.csv
+eval/results/*.jsonl
+eval/results/rag_qa_live_*/
+eval/results/search_eval.csv
+eval/results/product_resolution.csv
+!eval/results/semantic_search_summary.json
+!eval/results/retrieval_v2_cached/
+eval/results/retrieval_v2_cached/*
+!eval/results/retrieval_v2_cached/aggregate.json
+!eval/results/product_statistics_summary.json
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/

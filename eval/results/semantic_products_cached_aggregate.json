@@ -1,0 +1,14 @@
+{
+  "scope": "20-product v2 fixture only; exact-title self-retrieval integrity check using cached real product vectors, not independent semantic relevance evaluation",
+  "catalog_products": 20,
+  "embedding_model": "openai/text-embedding-3-small",
+  "dimensions": 1536,
+  "finite": true,
+  "queries": 20,
+  "query_type": "each fixture product vector queried against the same 20 fixture vectors",
+  "top1_self_match": 20,
+  "recall_at_5_self_match": 1.0,
+  "mrr_self_match": 1.0,
+  "full_catalog_evaluation": "not measured; no full-catalog product embedding artifacts or judged semantic query labels",
+  "human_validated": false
+}

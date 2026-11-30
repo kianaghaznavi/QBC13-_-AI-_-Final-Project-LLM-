@@ -1,0 +1,70 @@
+{
+  "scope": "oracle-evidence QA pilot; no retrieval/router/compare evaluation; reference criteria not human-validated",
+  "generator_model": "google/gemini-2.5-flash",
+  "judge_model": "google/gemini-2.5-flash-lite",
+  "same_model": false,
+  "selected": 10,
+  "attempted": 10,
+  "generated": 10,
+  "judged": 10,
+  "failed_or_unjudged": 0,
+  "scores": {
+    "all": {
+      "n": 10,
+      "grounding_score": {
+        "mean": 1,
+        "scored_n": 10
+      },
+      "relevance_score": {
+        "mean": 1,
+        "scored_n": 10
+      },
+      "reference_match_score": {
+        "mean": 1,
+        "scored_n": 10
+      }
+    },
+    "answerable": {
+      "n": 5,
+      "grounding_score": {
+        "mean": 1,
+        "scored_n": 5
+      },
+      "relevance_score": {
+        "mean": 1,
+        "scored_n": 5
+      },
+      "reference_match_score": {
+        "mean": 1,
+        "scored_n": 5
+      }
+    },
+    "unanswerable": {
+      "n": 5,
+      "grounding_score": {
+        "mean": 1,
+        "scored_n": 5
+      },
+      "relevance_score": {
+        "mean": 1,
+        "scored_n": 5
+      },
+      "reference_match_score": {
+        "mean": 1,
+        "scored_n": 5
+      }
+    }
+  },
+  "generated_with_invalid_citation": 0,
+  "generated_with_no_citations": 6,
+  "api_attempts": 21,
+  "api_responses": 20,
+  "usage_reported_responses": 20,
+  "reported_tokens": {
+    "prompt_tokens": 4500,
+    "completion_tokens": 2703,
+    "total_tokens": 7203
+  },
+  "mean_attempt_latency_s": 1.9092393333225377,
+  "monetary_cost": null
+}

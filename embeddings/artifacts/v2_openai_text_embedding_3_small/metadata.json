@@ -1,0 +1,28 @@
+{
+  "model": "openai/text-embedding-3-small",
+  "fixture": "fixtures/v2",
+  "batch_size": 32,
+  "request_budget_per_invocation": 8,
+  "review_source_sha256": "03f84e857d0a87a4a160ebb3af9f43fbf496631daadc0e5b7126633242196b80",
+  "product_source_sha256": "09827e05dfc0388dd35f7e6cd232392f56cd9ddad90ee2f9b716e8b212e3e8e0",
+  "reviews": {
+    "count": 111,
+    "dimensions": 1536,
+    "ids_sha256": "03f84e857d0a87a4a160ebb3af9f43fbf496631daadc0e5b7126633242196b80",
+    "finite": true
+  },
+  "products": {
+    "count": 20,
+    "dimensions": 1536,
+    "ids_sha256": "09827e05dfc0388dd35f7e6cd232392f56cd9ddad90ee2f9b716e8b212e3e8e0",
+    "finite": true
+  },
+  "stats": {
+    "requests": 0,
+    "prompt_tokens": 0,
+    "latency_s": 0.0,
+    "cache_hits": 0,
+    "errors": 0
+  },
+  "real_api": true
+}
