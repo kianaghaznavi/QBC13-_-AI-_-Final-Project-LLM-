@@ -61,3 +61,6 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# LLM cache
+cache/
